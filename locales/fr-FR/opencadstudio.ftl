@@ -1035,7 +1035,7 @@ common =
     .millimeters = Millimètres
     .model-title-case = Modèle
     .modify = Modifier
-    .move = Bouge
+    .move = Déplacer
     .multiple = Nombreux
     .multiplier-dimaltf = Multiplieur (DIMALTF)
     .name-title-case = Nom
@@ -6900,8 +6900,8 @@ ui =
     .automatically-add-scales = Ajouter automatiquement les échelles
     .backwards = En arrière
     .block-block = Bloc : __ocs_arg_block__
-    .bring-above-object = Apportez l'objet au-dessus
-    .bring-to-front = Faites le front
+    .bring-above-object = Au-dessus de l'objet
+    .bring-to-front = Placer au premier plan
     .building-scene-caches = Construire des caches de scène...
     .cad-application-for-architecture-engineering = CAD application pour Architecture & Engineering
     .clean-screen = Écran propre
@@ -6919,7 +6919,7 @@ ui =
         Personnalisation
         Afficher ou masquer les éléments de la barre d'état
     .custom = Personnalisé...
-    .draw-order = Ordre
+    .draw-order = Ordre de tracé
     .dynamic-input = Entrée dynamique
     .dynamic-input-f12 =
         Entrée dynamique
@@ -7087,8 +7087,8 @@ ui =
     .selection-filtering-limit-which-object-types-c =
         Filtre de sélection
         Limiter les types d'objets à sélectionner
-    .send-under-object = Envoyer sous objet
-    .send-to-back = Envoyer à l'arrière
+    .send-under-object = Au-dessous de l'objet
+    .send-to-back = Placer en arrière-plan
     .show-annotation-objects = Afficher les objets d’annotation
     .show-lineweight = Afficher le poids de la ligne
     .show-lineweight-lwdisplay =
@@ -7427,7 +7427,7 @@ style-manager =
     .block-extents = Limites du bloc
     .base-point = Point de base
 count-feature =
-    .selection = Count Selection
+    .selection = Compter la selection
     .review = Review Count Details
     .insert-field = Insert Count Field
     .expand-by = EXPAND BY
